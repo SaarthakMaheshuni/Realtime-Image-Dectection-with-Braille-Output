@@ -1,0 +1,26 @@
+• Setup Tesseract OCR:
+Set the path for the Tesseract executable.
+• Function to Capture Screen:
+Define a function capture_screen(region):
+Capture the entire screen.
+If a specific region is defined, crop the screen image to that region.
+Return the captured or cropped image.
+• Function to Extract Text:
+Define a function extract_text(image):
+Convert the image to grayscale.
+Use Tesseract OCR to extract text from the grayscale image.
+Return the extracted text.
+• Function to Send Text to Arduino:
+Define a function send_to_arduino(text, arduino_port, baud_rate):
+Try to establish a serial connection to the Arduino.
+If successful, send the extracted text to the Arduino.
+Close the serial connection.
+Handle any serial connection errors.
+• Main Loop:
+Define the main function:
+Determine the screen dimensions and set the region for text capture.
+Continuously capture the screen, extract text, and send it to the Arduino.
+Introduce a delay (e.g., 10 seconds) between captures to manage CPU usage.
+33
+• Start the Main Loop:
+Call the main function.

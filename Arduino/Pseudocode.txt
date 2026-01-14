@@ -1,0 +1,19 @@
+Arduino Pseudo Code
+• Define Braille Patterns:
+Create a 2D array braille to hold the braille patterns for each alphabet letter.
+• Setup Control Pins:
+Define an array controlPins to hold the pin numbers connected to the MOSFETs 
+controlling the solenoids.
+Define a buttonPin for the button input.
+Define an array alphabet containing the letters a to z.
+• Arduino Setup:
+Initialize the serial communication at a specific baud rate.
+Set the control pins and the button pin as output and input respectively.
+• Main Loop:
+Continuously check for incoming serial data.
+• If data is received:
+Read the text string.
+Iterate through each character of the text string.
+• For each character:
+Find the corresponding braille pattern.
+Activate the solenoids based on the braille pattern.
